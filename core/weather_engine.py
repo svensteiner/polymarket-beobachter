@@ -405,6 +405,13 @@ class WeatherEngine:
             f"var={ensemble.ensemble_variance:.4f} | edge={edge:.2%}"
         )
 
+        # Side-Channel: Per-Source Attributionen speichern fuer Learning-Loop
+        try:
+            from .ensemble_attribution import save_attribution
+            save_attribution(market.market_id, ensemble.per_source_probabilities)
+        except Exception as e:
+            logger.debug(f"Attribution save failed (non-critical): {e}")
+
         return create_observation(
             market_id=market.market_id, city=city,
             event_description=market.question,

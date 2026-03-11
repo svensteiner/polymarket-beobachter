@@ -638,6 +638,10 @@ class Orchestrator:
             # Step 5: Check and close resolved positions
             close_summary = check_and_close_resolved()
 
+            # Step 6: Learning-Loop - Update Modell-Gewichte bei Resolutions
+            if close_summary["closed"] > 0:
+                self._update_model_weights(close_summary)
+
             return StepResult(
                 name="paper_trader",
                 success=True,
@@ -762,6 +766,53 @@ class Orchestrator:
             logger.info("Outcome-Analyser: Performance-Report aktualisiert")
         except Exception as e:
             logger.debug(f"Outcome-Analyser fehlgeschlagen (unkritisch): {e}")
+
+    def _update_model_weights(self, close_summary: Dict[str, Any]) -> None:
+        """
+        Learning-Loop: Update Ensemble-Modellgewichte nach Market-Resolutions.
+
+        Liest per-source Attributionen aus dem Side-Channel und ruft
+        model_weights.record_resolution() auf.
+        """
+        try:
+            from core.ensemble_attribution import get_attribution, remove_attribution
+            from core.model_weights import record_resolution
+            from paper_trader.logger import get_paper_logger
+
+            paper_logger = get_paper_logger()
+            # Hole kuerzlich geschlossene Positionen (RESOLVED Status)
+            all_positions = paper_logger.get_all_positions()
+            resolved = [
+                p for p in all_positions
+                if p.status == "RESOLVED"
+                and p.exit_reason
+                and "Resolution" in (p.exit_reason or "")
+            ]
+
+            updates = 0
+            for pos in resolved:
+                attribution = get_attribution(pos.market_id)
+                if attribution is None:
+                    continue
+
+                # Outcome: 1=YES gewonnen, 0=NO gewonnen
+                if pos.side == "YES":
+                    outcome = 1 if (pos.exit_price and pos.exit_price > 0.5) else 0
+                else:
+                    outcome = 0 if (pos.exit_price and pos.exit_price > 0.5) else 1
+
+                record_resolution(
+                    model_forecasts=attribution,
+                    outcome=outcome,
+                    market_id=pos.market_id,
+                )
+                remove_attribution(pos.market_id)
+                updates += 1
+
+            if updates:
+                logger.info(f"Model-Gewichte aktualisiert: {updates} Resolutions verarbeitet")
+        except Exception as e:
+            logger.debug(f"Model weight update fehlgeschlagen (unkritisch): {e}")
 
     def _get_drawdown_summary(self) -> Dict[str, Any]:
         """Hole aktuellen Drawdown-Status fuer Summary."""
