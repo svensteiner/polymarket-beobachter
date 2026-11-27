@@ -1,3 +1,14 @@
+## 27.11.2026, 10:45 UTC · Tägliche Gmail-Pflege final geprüft
+
+- Bestehende Heartbeat-Automation `gmail-mandatsantworten-alle-4-stunden` per App aktualisiert und anschließend aus der gespeicherten TOML geprüft: ACTIVE, `FREQ=DAILY;INTERVAL=1`, Zielthread `01a0954c-77d4-71a3-9a55-1a31e42883a2`. Prompt nennt jetzt ausdrücklich Archivierung erledigter Headhunter-Verläufe, wiederherstellbaren Gmail-Papierkorb für eindeutige Werbung/Newsletter und kein endgültiges Löschen; offene Mandate sowie ungeklärte Zahlungs-, Sicherheits-, Technik- und private Nachrichten bleiben sichtbar. Leere Läufe bleiben still.
+- Aktueller Posteingang: 18 Nachrichten, ausschließlich markierte Sicherheits-/Zahlungs-/Technikmeldungen; keine Headhunter-Anfrage und keine eindeutige Werbung/Newsletter. Gmail-Suchen `in:inbox category:promotions` und `in:inbox unsubscribe` ergaben jeweils null. Künftige Tagesläufe übernehmen neue Eingänge; keine zusätzliche Automation angelegt.
+
+## 27.11.2026, 10:42 UTC · Restposteingang nach Zuständigkeit markiert
+
+- Nachprüfung: keine neue Mandatsmail; Posteingang inzwischen 18 Nachrichten. Zwei beantwortete ältere Finanzverläufe (Restrukturierer, Leasingauskunft der Oberbank) archiviert, nicht gelöscht.
+- Die 18 bewusst im Posteingang belassenen Nachrichten sind markiert: `Sicherheit/Prüfen` 10 (4 ungelesen), `Zahlung/Prüfen` 4 und `Technik/Prüfen` 4. Gmail-Labelzählungen und Archivaktionen geprüft. Ohne Svens Bestätigung keine Sicherheitswarnung oder Zahlungsforderung als erledigt behandeln; keine Links aus solchen Mails ungeprüft öffnen. `Interim CFO/Offen` unverändert 12 Nachrichten.
+- Tägliche Gmail-Heartbeat-Automation ist ACTIVE und auf diesen Thread gerichtet. Nächster Schritt: bei der nächsten tatsächlichen neuen Geschäftspost antworten und erledigte Vermittlerverläufe archivieren; die drei Prüflabel nur bei entscheidungsrelevanter Änderung anfassen.
+
 ## 27.11.2026, 10:38 UTC · Zweite Gmail-Bereinigung
 
 - Posteingang von 55 auf 20 Nachrichten (4 ungelesen) reduziert; 32 ältere Threads mit zusammen 35 Nachrichten archiviert. Darunter vergangene Termine mit Till Ewest und Konstantin Werner, die beantwortete Peak-One-Projektanfrage, eine alte Group-Factory-Antwort, ältere Korrespondenz und selbst weitergeleitete Unterlagen. Peak One, Ewest und Werner mit `Interim CFO` gekennzeichnet. Archivierung in Gmail bestätigt; nichts dauerhaft gelöscht.
