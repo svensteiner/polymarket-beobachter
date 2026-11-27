@@ -1,3 +1,22 @@
+## 27.11.2026, 10:38 UTC · Zweite Gmail-Bereinigung
+
+- Posteingang von 55 auf 20 Nachrichten (4 ungelesen) reduziert; 32 ältere Threads mit zusammen 35 Nachrichten archiviert. Darunter vergangene Termine mit Till Ewest und Konstantin Werner, die beantwortete Peak-One-Projektanfrage, eine alte Group-Factory-Antwort, ältere Korrespondenz und selbst weitergeleitete Unterlagen. Peak One, Ewest und Werner mit `Interim CFO` gekennzeichnet. Archivierung in Gmail bestätigt; nichts dauerhaft gelöscht.
+- Keine weiteren eindeutigen Newsletter oder Werbemails im Restposteingang (`category:promotions` und `unsubscribe` leer), daher in dieser Runde nichts in den Papierkorb verschoben. Die 20 verbleibenden Nachrichten betreffen Zahlungs-/Sicherheitsmeldungen, technische Störungen oder ältere Finanzkorrespondenz; nicht als erledigt unterstellt. Vier ungelesene Sicherheitsmeldungen: Claude-Geräte vom 24./26.11. und ältere Vercel-Anmeldungen vom 29.08. (eine mit Ort San Jose); nur Sven kann bestätigen, ob alle Zugriffe seine waren. `Interim CFO/Offen` weiterhin 12 Nachrichten, 2 ungelesen.
+- Tägliche bestehende Gmail-Automation weiterhin ACTIVE mit `FREQ=DAILY;INTERVAL=1`; kein neuer Lauf. Nächster Schritt: neue Geschäftspost und `Interim CFO/Offen` täglich auf konkrete Antwortpflicht prüfen; Finanz-/Sicherheitsmeldungen erst nach sachlicher Klärung archivieren.
+
+## 27.11.2026 · Gmail bereinigt und täglicher Check eingerichtet
+
+- Gmail-Posteingang von 231 auf 55 Nachrichten reduziert (Labelzählung). Erledigte Vermittlerverläufe, Bewerbungsbestätigungen, ältere Projektberichte und Belege archiviert; 14 eindeutige Newsletter-/Werbe-/Test-/abgelaufene Code-Nachrichten in den wiederherstellbaren Papierkorb verschoben. Private und unklare Nachrichten sowie offene Zahlungs-/Sicherheitsmeldungen belassen. Zwölf handlungsbedürftige Nachrichten mit Label `Interim CFO/Offen` aus dem Posteingang archiviert; sie bleiben dort auffindbar.
+- [F&P](https://mail.google.com/mail/u/0/#sent/1a21c8783fc4bca8): Teams-Termin heute 13:00–13:45 Uhr Wien bestätigt; Kalendereinladung bereits `accepted`. [Digital Associates](https://mail.google.com/mail/u/0/#sent/1a21c87c2fa8d9d6): konkretes Business-Central-/PE-Verkaufsmandat wegen fehlender Spezialerfahrung zurückgezogen, Interesse an Restrukturierung/Finance-Transformation erhalten. [DÖIM](https://mail.google.com/mail/u/0/#sent/1a21c8d1b1abc47d): angeforderten deutschen Foto-CV im Originalverlauf gesandt, Gmail-Anhang geprüft; Terminbuchung offen. SOLCOM-Eingangsbestätigung mit interner ID 1085715 erhalten; Jamie antwortete nach CV-Versand mit unverbindlicher Aussicht auf passende Rollen und Austausch im Januar.
+- Bestehende Gmail-Automation `gmail-mandatsantworten-alle-4-stunden` auf täglich `FREQ=DAILY;INTERVAL=1` umgestellt, bleibt ACTIVE. Prompt auf Gmail-Archivierung erledigter Headhunter-Verläufe, Papierkorb nur für eindeutige Werbung/Newsletter und neue Aktivität in `Interim CFO/Offen` aktualisiert; kein zweiter Lauf angelegt. [Bestehendes privates Versandprotokoll](https://drive.google.com/file/d/12qVoObzQMCtPORfQtHPJ0V-qMw51Tegu/view) aktualisiert und gelesen.
+- Nächster Schritt: Rückmeldung zu cc interim (Stundensatz/Präsenztage und Unterschrift) sowie Bridge (vertrauliche Klarnamen/Größen) abwarten; Keyplayer-Portal, VALTUS-Referenzen und die anderen offenen Vorgänge nur mit belegten Pflichtangaben bearbeiten. Vor weiteren Archivierungen aktuelle Interviews und Rechnungs-/Sicherheitsmeldungen aussparen.
+
+## 27.11.2026 · SOLCOM-Bewerbung und Jamie-CV versandt
+
+- SOLCOM #1085726 auf ausdrücklichen Auftrag über das offizielle Formular mit Foto-CV eingereicht. Die Oberfläche bestätigte „Die Bewerbung wurde erfolgreich eingereicht.“ MS SQL und REST wurden nicht als vorhandene Praxis dargestellt; Honorar nicht zugesagt. [Originalanzeige](https://www.solcom.de/fuer-freiberufler/projektliste/1085726-ai-produktentwickler-automatisierung-mwd) · [Privater Drive-Beleg/Status](https://drive.google.com/file/d/1pz4XwzFaV4oDigY0Oy73UX5tbb9RrfP1/view) · [separate E-Mail-Eingangsbestätigung](https://mail.google.com/mail/u/0/#all/1a21c60ee3b4e259) mit interner Nummer 1085715. Portal-Eingangszeitstempel unknown.
+- Nach dem Gespräch am 27.11. um 10:00 Uhr Wien an Jamie Colwell / SystemsAccountants den englischen, zweitseitigen Foto-CV mit Schwerpunkt Finance Systems, SAP FI, IFRS, Change und Automatisierung im ursprünglichen Gmail-Geschäftsverlauf gesendet. Gmail SENT 2026-11-27T09:44:37Z, Empfänger und PDF-Anhang (206251 Bytes) geprüft. [Gmail](https://mail.google.com/mail/u/0/#sent/1a21c647c2730645) · [CV privat in Drive](https://drive.google.com/file/d/1Yq5mbcgT6ajxLNmMxA5dWUF03ee8RHDK/view). Lokaler PDF-SHA-256: `7A7A29A6D73CCA3D498DB946B67444C9FD1B2CA9B12F4843AACF953B0C566325`.
+- [Bestehendes privates Versandprotokoll](https://drive.google.com/file/d/12qVoObzQMCtPORfQtHPJ0V-qMw51Tegu/view) um beide Aktionen ergänzt und nach Aktualisierung gelesen. Nächster Schritt: konkrete Rückmeldungen von SOLCOM und Jamie bearbeiten; keine Doppelbewerbung und kein erneuter CV-Versand ohne neuen Anlass.
+
 ## 13.11.2026 · Vermittlerantworten, Kennzahlen und E-Mail-Archiv
 
 - Gmail im Originalverlauf gesendet und geprüft: Vires Conferre / Till Ewest Freitag 20.11. 10:00 Uhr Wien vorgeschlagen (1a1d58ede1ee7ed9), Boyden Speichereinwilligung (1a1d58ee3ca701fd), Delville ausführlicherer Foto-CV mit einzelnen Interim-Stationen (1a1d5914929821fc), Get Your Talent Profil über den offiziellen E-Mail-Weg (1a1d59152039231b). Sparkm 16.11. 15:00–15:30 Uhr Wien im Kalender bestätigt. HAPEKO und Concord/Cobalt warten auf separate Bestätigungsmails.
@@ -2094,21 +2113,3 @@ Produktionsrunde 2026-09-30 09 Uhr: setup_research.ps1 gehaertet. Vorhandene .ve
 - Pending: 5174666 proposed `.495/.505` (not final), 5178128 open, 5169563 Genoa/No soccer 16:00 UTC start; check after 18:00 UTC.
 - Do not repoll the three 1704 settlements or prior nine; no new horizons/evaluator run until status changes.
 - Shell startup/read delays occurred; saved GET eventually succeeded. Sampler was not touched.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
