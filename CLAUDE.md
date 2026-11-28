@@ -1,3 +1,9 @@
+## 28.11.2026, 09:22 UTC · Täglicher Gmail-Check
+
+- [Spiegel Institut / Tim Jarzombek](https://mail.google.com/mail/u/0/#all/1a21d022bca67322) lehnte die befristete Finance-Specialist-Stelle am 27.11. ab, ausdrücklich weil die Anstellung aus Österreich intern nicht möglich ist. Kein neuer Kontakt/keine Antwort nötig. Original-Mail ohne Anhang mit Gmail-ID, Kopfzeilen und Volltext [privat im Drive-Archiv](https://drive.google.com/file/d/1hXq1eINyGN5KDNL0AjReevU4dilz5-of/view) abgelegt und zurückgelesen; Gmail-Thread mit `Interim CFO` markiert und archiviert. Keine erneute Bewerbung auf dieselbe Stelle.
+- [Karoline Angerer / BKA](https://mail.google.com/mail/u/0/#all/1a20e6a995bdd3d4) antwortete am 27.11. auf Svens KI-Austauschmail: grundsätzliches Interesse an Gespräch, Kollege Herr Trotzky soll Termin koordinieren. Noch kein konkreter Termin oder Mandat; offen im Posteingang, keine automatische Antwort gesandt. Relevante neue Cineplexx-Energieprojektmails und Testdatei wurden nicht als Werbung entsorgt.
+- `Interim CFO/Offen` hatte keine neue Aktivität im 36-Stunden-Fenster. Nächster Schritt: BKA-Terminbestätigung abwarten; nur bei konkretem Angebot Kalender prüfen. Kein weiterer Versand in dieser Runde.
+
 ## 28.11.2026, 07:30 UTC · Marktscreening
 
 - Neue qualifizierte Originalausschreibung: [Coinspaid Head of Accounting](https://jobs.eu.lever.co/coinspaid/5c374137-ac44-47e8-8f21-21ec08c057b9), Vollzeit, `Remote - European Region`/zugleich `Hybrid`; Fintech/Krypto, IFRS, internationale Accounting-Teams und Automatisierung passen zu Bitpanda und bestätigter Finance-Praxis. Österreich-Anstellung/Präsenzpflicht und Gehalt unknown. Keine Bewerbung/kein CV-Versand ohne konkrete Freigabe.
