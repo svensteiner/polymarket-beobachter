@@ -1,3 +1,9 @@
+## 29.11.2026, 11:17 UTC · Gmail und Verfügbarkeit
+
+- Posteingang der letzten 14 Tage geprüft: seit dem 27.11. keine neue Headhunter- oder Mandatsmail. Neuere Cineplexx-Energieberichte und Thomas' Projektkorrespondenz sind sachlich, keine Mandatsantwort; BKA-Terminbestätigung steht noch aus.
+- Offene cc-interim-Nachricht von Anna Rösch (26.11.) beantwortet: Dezember drei Tage/Woche für ein neues Mandat, Selbstauskunft weiter offen. Gmail-SENT-ID `1a227037056735f6` im Originalverlauf verifiziert. [Privater Drive-Versandlog](https://drive.google.com/file/d/12qVoObzQMCtPORfQtHPJ0V-qMw51Tegu/view) ergänzt und zurückgelesen.
+- freelance.de-Erinnerung (25.11.) nennt weiterhin „In Vollzeit verfügbar“; für Dezember widersprüchlich. Browserprofil verlangte Login, daher keine Statusänderung. Nächster Schritt: Nutzer im geöffneten freelance.de-Tab anmelden; dann auf drei Tage/Woche bzw. passenden Teilzeitstatus ändern und speichern. Keine Passwortänderung.
+- Fehlerkorrektur: Drive-Versandlog war kurz mit älterer lokaler Kopie überschrieben; unmittelbar aus der exakten lokalen Version (283877 Bytes, 280036 Zeichen wie vor dem Überschreiben) wiederhergestellt, neuen Eintrag ergänzt, Alt-/Neutext nach Drive-Update geprüft. Keine anderen Dateien betroffen.
 ## 29.11.2026, 07:32 UTC · Marktscreening
 
 - Neue originale [Buenro Head of Finance](https://buenro.factorial.com/job_posting/head-of-finance-325926): Vollzeit als Vendor/Contractor, vollständig remote CET ±3h, Finance-Aufbau/Marketplace-Zahlungen/Audit/KI-Automatisierung. Wien liegt in Zeitzone; Österreich-Vertragsmöglichkeit und Honorar unknown, Equity zusätzlich ohne bezifferten Wert. Formale ACA/ACCA/CPA- oder gleichwertige Qualifikation im Original verlangt; bei Sven nicht bestätigt. Keine Bewerbung/kein CV ohne konkrete Freigabe.
@@ -2142,3 +2148,10 @@ Produktionsrunde 2026-09-30 09 Uhr: setup_research.ps1 gehaertet. Vorhandene .ve
 - Pending: 5174666 proposed `.495/.505` (not final), 5178128 open, 5169563 Genoa/No soccer 16:00 UTC start; check after 18:00 UTC.
 - Do not repoll the three 1704 settlements or prior nine; no new horizons/evaluator run until status changes.
 - Shell startup/read delays occurred; saved GET eventually succeeded. Sampler was not touched.
+## 29.11.2026, 11:17 UTC · Gmail und Verfügbarkeit
+
+- Posteingang der letzten 14 Tage geprüft: seit dem 27.11. keine neue Headhunter- oder Mandatsmail. Neuere Cineplexx-Energieberichte und Thomas' Projektkorrespondenz sind sachlich, keine Mandatsantwort; BKA-Terminbestätigung steht noch aus.
+- Offene cc-interim-Nachricht von Anna Rösch (26.11.) beantwortet: Dezember drei Tage/Woche für ein neues Mandat, Selbstauskunft weiter offen. Gmail-SENT-ID `1a227037056735f6` im Originalverlauf verifiziert. [Privater Drive-Versandlog](https://drive.google.com/file/d/12qVoObzQMCtPORfQtHPJ0V-qMw51Tegu/view) ergänzt und zurückgelesen.
+- freelance.de-Erinnerung (25.11.) nennt weiterhin „In Vollzeit verfügbar“; für Dezember widersprüchlich. Browserprofil verlangte Login, daher keine Statusänderung. Nutzer muss sich im geöffneten freelance.de-Tab anmelden; danach auf drei Tage/Woche bzw. passenden Teilzeitstatus ändern und speichern. Keine Passwortänderung.
+- Fehlerkorrektur: Drive-Versandlog war kurz mit älterer lokaler Kopie überschrieben; unmittelbar aus der exakten lokalen Version (283877 Bytes, 280036 Zeichen wie vor dem Überschreiben) wiederhergestellt, neuen Eintrag ergänzt, Alt-/Neutext nach Drive-Update geprüft. Keine anderen Dateien betroffen.
+
